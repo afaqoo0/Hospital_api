@@ -1,0 +1,514 @@
+[
+  {
+    "city": "Karachi",
+    "clinics": [
+      {
+        "id": "kar-001",
+        "name": "Aga Khan University Hospital",
+        "address": "Stadium Rd, Karachi",
+        "latitude": 24.9150,
+        "longitude": 67.0657,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Aga_Khan_Hospital%2C_Karachi.jpg",
+        "source": "Aga Khan University Hospitals / public listings"
+      },
+      {
+        "id": "kar-002",
+        "name": "Liaquat National Hospital",
+        "address": "Rashid Minhas Road, Karachi",
+        "latitude": 24.9116,
+        "longitude": 67.0645,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Liaquat_National_Hospital.jpg",
+        "source": "Liaquat National / directories"
+      },
+      {
+        "id": "kar-003",
+        "name": "Indus Hospital & Health Network (Korangi)",
+        "address": "Korangi Crossing, Karachi",
+        "latitude": 24.8638,
+        "longitude": 67.0722,
+        "image": "https://www.indushospital.org.pk/assets/images/indus-building.jpg",
+        "source": "Indus Hospital official site"
+      }
+    ]
+  },
+  {
+    "city": "Lahore",
+    "clinics": [
+      {
+        "id": "lhr-001",
+        "name": "Mayo Hospital",
+        "address": "Mayo Hospital Rd, Lahore",
+        "latitude": 31.5204,
+        "longitude": 74.3436,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Mayo_Hospital%2C_Lahore.jpg",
+        "source": "Mayo Hospital / Wikipedia"
+      },
+      {
+        "id": "lhr-002",
+        "name": "Services Hospital",
+        "address": "Shahrah-e-Quaid-e-Azam, Lahore",
+        "latitude": 31.5125,
+        "longitude": 74.3311,
+        "image": "",
+        "source": "Punjab health directories / hospital website"
+      },
+      {
+        "id": "lhr-003",
+        "name": "Shaukat Khanum Memorial Cancer Hospital (Lahore)",
+        "address": "Shaukat Khanum St, Lahore",
+        "latitude": 31.5202,
+        "longitude": 74.4030,
+        "image": "https://shaukatkhanum.org.pk/images/skmch-lahore.jpg",
+        "source": "Shaukat Khanum official"
+      }
+    ]
+  },
+  {
+    "city": "Islamabad",
+    "clinics": [
+      {
+        "id": "isb-001",
+        "name": "Shifa International Hospital",
+        "address": "Pitras Bukhari Rd, H-8/4, Islamabad",
+        "latitude": 33.6938,
+        "longitude": 73.0630,
+        "image": "https://www.shifa.com.pk/wp-content/uploads/2019/08/shifa-exterior.jpg",
+        "source": "Shifa International official"
+      },
+      {
+        "id": "isb-002",
+        "name": "Pakistan Institute of Medical Sciences (PIMS)",
+        "address": "G-8/3, Islamabad",
+        "latitude": 33.6844,
+        "longitude": 73.0571,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/PIMS_Entrance.jpg",
+        "source": "PIMS / government listing"
+      },
+      {
+        "id": "isb-003",
+        "name": "Maroof International Hospital (F-10)",
+        "address": "F-10 Markaz, Islamabad",
+        "latitude": 33.6995,
+        "longitude": 73.0369,
+        "image": "https://maroofhospital.com/wp-content/uploads/2020/11/maroof-hospital.jpg",
+        "source": "Maroof Hospital website"
+      }
+    ]
+  },
+  {
+    "city": "Rawalpindi",
+    "clinics": [
+      {
+        "id": "rwp-001",
+        "name": "Benazir Bhutto Hospital (Rawalpindi)",
+        "address": "Rawal Rd, Rawalpindi",
+        "latitude": 33.6010,
+        "longitude": 73.0420,
+        "image": "",
+        "source": "Punjab health / local directories"
+      },
+      {
+        "id": "rwp-002",
+        "name": "Holy Family Hospital Rawalpindi",
+        "address": "Chaklala Rd, Rawalpindi",
+        "latitude": 33.6150,
+        "longitude": 73.0525,
+        "image": "",
+        "source": "Holy Family Hospital listings"
+      },
+      {
+        "id": "rwp-003",
+        "name": "Combined Military Hospital (CMH) Rawalpindi",
+        "address": "CMH Road, Rawalpindi",
+        "latitude": 33.5985,
+        "longitude": 73.0352,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/CMH_Rawalpindi.jpg",
+        "source": "CMH official / defense sources"
+      }
+    ]
+  },
+  {
+    "city": "Peshawar",
+    "clinics": [
+      {
+        "id": "psh-001",
+        "name": "Lady Reading Hospital",
+        "address": "Sukarno Rd, Peshawar",
+        "latitude": 34.0099,
+        "longitude": 71.5785,
+        "image": "https://instacare.pk/uploads/hospitals/1/lady-reading-hospital.jpg",
+        "source": "Lady Reading / health directories"
+      },
+      {
+        "id": "psh-002",
+        "name": "Rehman Medical Institute (RMI) Peshawar",
+        "address": "Hayatabad, Peshawar",
+        "latitude": 34.0150,
+        "longitude": 71.5256,
+        "image": "https://instacare.pk/uploads/hospitals/1/rehman-medical-institute.jpg",
+        "source": "RMI official"
+      },
+      {
+        "id": "psh-003",
+        "name": "Northwest General Hospital Hayatabad",
+        "address": "Hayatabad, Peshawar",
+        "latitude": 34.0052,
+        "longitude": 71.5177,
+        "image": "https://northwestgeneral.com/wp-content/uploads/2019/05/NWGH.jpg",
+        "source": "Northwest General official"
+      }
+    ]
+  },
+  {
+    "city": "Faisalabad",
+    "clinics": [
+      {
+        "id": "fbd-001",
+        "name": "Allied Hospital Faisalabad",
+        "address": "Jaranwala Road, Faisalabad",
+        "latitude": 31.4086,
+        "longitude": 73.0845,
+        "image": "https://health.punjab.gov.pk/Images/allied-hospital-faisalabad.jpg",
+        "source": "Allied Hospital / Punjab Health"
+      },
+      {
+        "id": "fbd-002",
+        "name": "DHQ Hospital Faisalabad",
+        "address": "Mall Road, Faisalabad",
+        "latitude": 31.4189,
+        "longitude": 73.0793,
+        "image": "",
+        "source": "DHQ listings / Punjab Health"
+      },
+      {
+        "id": "fbd-003",
+        "name": "St. Raphael's Hospital Faisalabad",
+        "address": "Railway Rd, Faisalabad",
+        "latitude": 31.4155,
+        "longitude": 73.0887,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/St_Raphael%27s_Hospital_Faisalabad.jpg",
+        "source": "St. Raphael's / local directories"
+      }
+    ]
+  },
+  {
+    "city": "Multan",
+    "clinics": [
+      {
+        "id": "mlt-001",
+        "name": "Nishtar Hospital Multan",
+        "address": "Nishtar Rd, Multan",
+        "latitude": 30.2048,
+        "longitude": 71.4745,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Nishtar_Hospital_Multan.jpg",
+        "source": "Nishtar Hospital / Wikipedia"
+      },
+      {
+        "id": "mlt-002",
+        "name": "Medicare Cardiology Centre Multan",
+        "address": "Nishtar Road, Multan",
+        "latitude": 30.2061,
+        "longitude": 71.4738,
+        "image": "https://medicaremultan.pk/wp-content/uploads/2020/10/medicare.jpg",
+        "source": "Medicare Multan official"
+      },
+      {
+        "id": "mlt-003",
+        "name": "Colony Hospital Multan",
+        "address": "Sadiqabad Rd, Multan",
+        "latitude": 30.1975,
+        "longitude": 71.4700,
+        "image": "",
+        "source": "Local clinic listings"
+      }
+    ]
+  },
+  {
+    "city": "Quetta",
+    "clinics": [
+      {
+        "id": "qtb-001",
+        "name": "Combined Military Hospital (CMH) Quetta",
+        "address": "Sariab Rd, Quetta",
+        "latitude": 30.1798,
+        "longitude": 66.9750,
+        "image": "",
+        "source": "CMH / local health directories"
+      },
+      {
+        "id": "qtb-002",
+        "name": "Fatima Jinnah General & Chest Hospital",
+        "address": "Satellite Town, Quetta",
+        "latitude": 30.1870,
+        "longitude": 66.9885,
+        "image": "",
+        "source": "Provincial health listings"
+      },
+      {
+        "id": "qtb-003",
+        "name": "Sandmen Hospital Quetta",
+        "address": "University Rd, Quetta",
+        "latitude": 30.1980,
+        "longitude": 66.9960,
+        "image": "",
+        "source": "Local directories"
+      }
+    ]
+  },
+  {
+    "city": "Sialkot",
+    "clinics": [
+      {
+        "id": "skt-001",
+        "name": "Allied Hospital Sialkot",
+        "address": "Airport Road, Sialkot",
+        "latitude": 32.5000,
+        "longitude": 74.5239,
+        "image": "",
+        "source": "Local hospital listings"
+      },
+      {
+        "id": "skt-002",
+        "name": "Sardar Begum Memorial Hospital",
+        "address": "Circular Road, Sialkot",
+        "latitude": 32.4930,
+        "longitude": 74.5220,
+        "image": "",
+        "source": "Local directories"
+      },
+      {
+        "id": "skt-003",
+        "name": "Sialkot Medical Complex",
+        "address": "Model Town, Sialkot",
+        "latitude": 32.4850,
+        "longitude": 74.5180,
+        "image": "",
+        "source": "Local listing"
+      }
+    ]
+  },
+  {
+    "city": "Gujranwala",
+    "clinics": [
+      {
+        "id": "grw-001",
+        "name": "DHQ Teaching Hospital Gujranwala",
+        "address": "Sialkot Rd, Gujranwala",
+        "latitude": 32.1877,
+        "longitude": 74.1945,
+        "image": "",
+        "source": "Punjab Health / local directories"
+      },
+      {
+        "id": "grw-002",
+        "name": "Gujranwala Medical Complex",
+        "address": "Civil Lines, Gujranwala",
+        "latitude": 32.1890,
+        "longitude": 74.1956,
+        "image": "",
+        "source": "Local listings"
+      },
+      {
+        "id": "grw-003",
+        "name": "National Hospital Gujranwala",
+        "address": "Pindi Bhattian Rd, Gujranwala",
+        "latitude": 32.1908,
+        "longitude": 74.1968,
+        "image": "",
+        "source": "Clinic listings"
+      }
+    ]
+  },
+  {
+    "city": "Hyderabad",
+    "clinics": [
+      {
+        "id": "hyd-001",
+        "name": "Liaquat University Hospital (LUMHS) Hyderabad",
+        "address": "Jamshoro Rd, Hyderabad",
+        "latitude": 25.3960,
+        "longitude": 68.3578,
+        "image": "",
+        "source": "LUMHS / university hospital"
+      },
+      {
+        "id": "hyd-002",
+        "name": "Dow University Teaching Hospital (Hyderabad campus)",
+        "address": "Hyderabad",
+        "latitude": 25.3965,
+        "longitude": 68.3585,
+        "image": "",
+        "source": "Dow University listings"
+      },
+      {
+        "id": "hyd-003",
+        "name": "City Care Hospital Hyderabad",
+        "address": "Bolton Market Rd, Hyderabad",
+        "latitude": 25.3940,
+        "longitude": 68.3640,
+        "image": "",
+        "source": "Local clinics"
+      }
+    ]
+  },
+  {
+    "city": "Sukkur",
+    "clinics": [
+      {
+        "id": "suk-001",
+        "name": "Gambat Institute of Medical Sciences (GIMS Sukkur region)",
+        "address": "Sukkur vicinity",
+        "latitude": 27.7042,
+        "longitude": 68.8570,
+        "image": "",
+        "source": "Regional health listings"
+      },
+      {
+        "id": "suk-002",
+        "name": "Thomson Hospital Sukkur",
+        "address": "Sukkur",
+        "latitude": 27.7050,
+        "longitude": 68.8590,
+        "image": "",
+        "source": "Local directories"
+      },
+      {
+        "id": "suk-003",
+        "name": "Civil Hospital Sukkur",
+        "address": "Near Railway Station, Sukkur",
+        "latitude": 27.7000,
+        "longitude": 68.8575,
+        "image": "",
+        "source": "Civil Hospital listings"
+      }
+    ]
+  },
+  {
+    "city": "Bahawalpur",
+    "clinics": [
+      {
+        "id": "bhw-001",
+        "name": "Bahawal Victoria Hospital",
+        "address": "Bahawalpur",
+        "latitude": 29.3871,
+        "longitude": 71.6836,
+        "image": "",
+        "source": "Provincial hospital listings"
+      },
+      {
+        "id": "bhw-002",
+        "name": "Civil Hospital Bahawalpur",
+        "address": "Bahawalpur",
+        "latitude": 29.3940,
+        "longitude": 71.6820,
+        "image": "",
+        "source": "Local directories"
+      },
+      {
+        "id": "bhw-003",
+        "name": "Shaikh Zayed Hospital Bahawalpur",
+        "address": "Bahawalpur",
+        "latitude": 29.3900,
+        "longitude": 71.6850,
+        "image": "",
+        "source": "Hospital networks"
+      }
+    ]
+  },
+  {
+    "city": "Sargodha",
+    "clinics": [
+      {
+        "id": "srg-001",
+        "name": "DHQ Teaching Hospital Sargodha",
+        "address": "Sargodha",
+        "latitude": 32.0831,
+        "longitude": 72.6710,
+        "image": "",
+        "source": "Punjab Health"
+      },
+      {
+        "id": "srg-002",
+        "name": "District Headquarter Hospital Sargodha",
+        "address": "Sargodha",
+        "latitude": 32.0746,
+        "longitude": 72.6850,
+        "image": "",
+        "source": "Local listings"
+      },
+      {
+        "id": "srg-003",
+        "name": "Sargodha Medical Centre",
+        "address": "Sargodha",
+        "latitude": 32.0755,
+        "longitude": 72.6790,
+        "image": "",
+        "source": "Clinic directories"
+      }
+    ]
+  },
+  {
+    "city": "Abbottabad",
+    "clinics": [
+      {
+        "id": "abt-001",
+        "name": "Ayub Teaching Hospital",
+        "address": "Mansehra Rd, Abbottabad",
+        "latitude": 34.1466,
+        "longitude": 73.2107,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Ayub_Teaching_Hospital.jpg",
+        "source": "Ayub Teaching Hospital"
+      },
+      {
+        "id": "abt-002",
+        "name": "Lady Reading Hospital Abbottabad (branch)",
+        "address": "Abbottabad",
+        "latitude": 34.1480,
+        "longitude": 73.2170,
+        "image": "",
+        "source": "Local listings"
+      },
+      {
+        "id": "abt-003",
+        "name": "Combined Military Hospital (CMH) Abbottabad",
+        "address": "Abbottabad cantonment",
+        "latitude": 34.1460,
+        "longitude": 73.2080,
+        "image": "",
+        "source": "Defense / CMH listings"
+      }
+    ]
+  },
+  {
+    "city": "Mirpur (AJK)",
+    "clinics": [
+      {
+        "id": "mrp-001",
+        "name": "Mirpur Hospital",
+        "address": "Mirpur, Azad Jammu & Kashmir",
+        "latitude": 33.1484,
+        "longitude": 73.7517,
+        "image": "",
+        "source": "Local health listings"
+      },
+      {
+        "id": "mrp-002",
+        "name": "Mohra Hospital Mirpur",
+        "address": "Mirpur",
+        "latitude": 33.1500,
+        "longitude": 73.7400,
+        "image": "",
+        "source": "Local directories"
+      },
+      {
+        "id": "mrp-003",
+        "name": "Azad Jammu & Kashmir Medical Centre",
+        "address": "Mirpur",
+        "latitude": 33.1490,
+        "longitude": 73.7500,
+        "image": "",
+        "source": "Regional listings"
+      }
+    ]
+  }
+]
